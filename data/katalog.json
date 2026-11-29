@@ -1,7 +1,7 @@
 {
   "meta": {
     "sourceUrl": "https://www.stoneconnection.cz/katalog/",
-    "syncedAt": "2026-11-28T14:20:20.350Z",
+    "syncedAt": "2026-11-29T14:23:51.589Z",
     "totalProducts": 118,
     "inStockCount": 47
   },
@@ -37,8 +37,8 @@
       "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1789540657/zula_amarelo_macieira_trysk_deska_aa3bbc2f51.jpg",
       "sceneTexture": {
         "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1789540657/zula_amarelo_macieira_trysk_deska_aa3bbc2f51.jpg",
-        "widthCm": 183,
-        "heightCm": 98,
+        "widthCm": 154,
+        "heightCm": 84,
         "source": "slab",
         "finish": "antislip"
       },
@@ -295,11 +295,11 @@
       "textureScale": "slab",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1760010490/zula_aurora_india_detail2_9361c2bd6c.jpg",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1760010490/zula_aurora_india_detail2_9361c2bd6c.jpg",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1763720555/aurora_india_blok280_deska_cb8d0f1725.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761919328/zula_aurora_india_blok219_e467874890.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1763720555/aurora_india_blok280_deska_cb8d0f1725.jpg",
-        "widthCm": 168,
-        "heightCm": 99,
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761919328/zula_aurora_india_blok219_e467874890.jpg",
+        "widthCm": 166,
+        "heightCm": 104,
         "source": "slab",
         "finish": "polished"
       },
@@ -549,8 +549,8 @@
       "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1790679699/zula_azul_platino_deska_ea8de8640e.jpg",
       "sceneTexture": {
         "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1790679699/zula_azul_platino_deska_ea8de8640e.jpg",
-        "widthCm": 185,
-        "heightCm": 106,
+        "widthCm": 190,
+        "heightCm": 111,
         "source": "slab",
         "finish": "polished"
       },
@@ -687,11 +687,11 @@
       "textureScale": "slab",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1767961182/zula_bararp_detail_9513d20002.jpg",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1767961182/zula_bararp_detail_9513d20002.jpg",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.26,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1762159707/zula_bararp_blok50120171_863f89112b.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.26,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1764667504/zula_bararp_blok501270306_0e60da8f32.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.26,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1762159707/zula_bararp_blok50120171_863f89112b.jpg",
-        "widthCm": 142,
-        "heightCm": 79,
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.26,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1764667504/zula_bararp_blok501270306_0e60da8f32.jpg",
+        "widthCm": 160,
+        "heightCm": 59,
         "source": "slab",
         "finish": "polished"
       },
@@ -971,11 +971,11 @@
       "textureScale": "slab",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1760610570/mramor_bianco_carrara_detail_728baf20ae.jpg",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1760610570/mramor_bianco_carrara_detail_728baf20ae.jpg",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1779789430/mramor_bianco_carrara_blok_BC_2020_78e6e410e5.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1762160394/mramor_bianco_carrara_blok569_1ca7bbaa0a.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1779789430/mramor_bianco_carrara_blok_BC_2020_78e6e410e5.jpg",
-        "widthCm": 182,
-        "heightCm": 98,
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1762160394/mramor_bianco_carrara_blok569_1ca7bbaa0a.jpg",
+        "widthCm": 173,
+        "heightCm": 109,
         "source": "slab",
         "finish": "polished"
       },
@@ -2327,9 +2327,9 @@
       "textureScale": "fine",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1760009148/zula_cinza_ariz_lesk_detail_3fe60d5602.jpg",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1760009148/zula_cinza_ariz_lesk_detail_3fe60d5602.jpg",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1763734028/zula_cinza_ariz_trysk_detail_48082acadd.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1789545746/zula_cinza_ariz_trysk_detail_2e7ad92baa.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1763734028/zula_cinza_ariz_trysk_detail_48082acadd.jpg",
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1789545746/zula_cinza_ariz_trysk_detail_2e7ad92baa.jpg",
         "widthCm": 28,
         "heightCm": 20,
         "source": "detail",
@@ -3961,11 +3961,11 @@
       "textureScale": "slab",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1788329839/mramor_moleanos_brus_detail_2632d185cc.jpg",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1788329839/mramor_moleanos_brus_detail_2632d185cc.jpg",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1788329768/mramor_moleanos_lesk_deska_f4d31a56b5.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1788329818/mramor_moleanos_brus_deska_850ed0b475.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1788329768/mramor_moleanos_lesk_deska_f4d31a56b5.jpg",
-        "widthCm": 164,
-        "heightCm": 82,
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1788329818/mramor_moleanos_brus_deska_850ed0b475.jpg",
+        "widthCm": 110,
+        "heightCm": 93,
         "source": "slab",
         "finish": "polished"
       },
@@ -4165,11 +4165,11 @@
       "textureScale": "slab",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1760081499/zula_multicolor_red_detail_98f5760e03.jpg",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1760081499/zula_multicolor_red_detail_98f5760e03.jpg",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761922965/zula_multicolor_red_blok43643_8631eab53d.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761922964/zula_multicolor_red_blok43650_fcd83a9305.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761922965/zula_multicolor_red_blok43643_8631eab53d.jpg",
-        "widthCm": 186,
-        "heightCm": 114,
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761922964/zula_multicolor_red_blok43650_fcd83a9305.jpg",
+        "widthCm": 181,
+        "heightCm": 108,
         "source": "slab",
         "finish": "polished"
       },
@@ -4998,11 +4998,11 @@
       "textureScale": "slab",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1760697769/zula_paradiso_classico_detail_f83c5c37c4.jpg",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1760697769/zula_paradiso_classico_detail_f83c5c37c4.jpg",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761914706/zula_paradiso_classico_blok42850_d42aaa1811.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761914712/zula_paradiso_classico_blok10137_5d140121dd.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761914706/zula_paradiso_classico_blok42850_d42aaa1811.jpg",
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761914712/zula_paradiso_classico_blok10137_5d140121dd.jpg",
         "widthCm": 186,
-        "heightCm": 82,
+        "heightCm": 101,
         "source": "slab",
         "finish": "polished"
       },
@@ -5289,11 +5289,11 @@
       "textureScale": "slab",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1760082141/zula_premium_black_detail_ac60424888.png",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1760082141/zula_premium_black_detail_ac60424888.png",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1791528732/zula_premium_black_deska_blok7182_81fa8fc1f7.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1791528678/zula_premium_black_deska_blok7180_63c71e076a.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1791528732/zula_premium_black_deska_blok7182_81fa8fc1f7.jpg",
-        "widthCm": 180,
-        "heightCm": 97,
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1791528678/zula_premium_black_deska_blok7180_63c71e076a.jpg",
+        "widthCm": 184,
+        "heightCm": 89,
         "source": "slab",
         "finish": "polished"
       },
@@ -5599,11 +5599,11 @@
       "textureScale": "slab",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1760082403/zula_salone_detail_c6f6374371.jpg",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1760082403/zula_salone_detail_c6f6374371.jpg",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1762158441/zula_salone_blok44094_f597ae4491.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1762158439/zula_salone_blok44654_85fa0f1d8e.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1762158441/zula_salone_blok44094_f597ae4491.jpg",
-        "widthCm": 194,
-        "heightCm": 111,
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1762158439/zula_salone_blok44654_85fa0f1d8e.jpg",
+        "widthCm": 184,
+        "heightCm": 113,
         "source": "slab",
         "finish": "polished"
       },
@@ -6079,9 +6079,9 @@
       "textureScale": "fine",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1760082701/zula_steel_grey_detail_d9ce1e50b1.jpg",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1760082701/zula_steel_grey_detail_d9ce1e50b1.jpg",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1787906520/zula_steel_grey_leather_skin_detail_PO_250071_87924e52e3.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1787907097/zula_steel_grey_lesk_detail_d2ec7c35b1.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1787906520/zula_steel_grey_leather_skin_detail_PO_250071_87924e52e3.jpg",
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1787907097/zula_steel_grey_lesk_detail_d2ec7c35b1.jpg",
         "widthCm": 35,
         "heightCm": 25,
         "source": "detail",
@@ -6312,11 +6312,11 @@
       "textureScale": "slab",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1760096490/quartzite_taj_mahal_detail_bf0f009148.jpg",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1760096490/quartzite_taj_mahal_detail_bf0f009148.jpg",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761917409/quartzite_taj_mahal_blok12012_e4a9c41e2d.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761916500/quartzite_naica_blok10730_486629825b.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761917409/quartzite_taj_mahal_blok12012_e4a9c41e2d.jpg",
-        "widthCm": 189,
-        "heightCm": 104,
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761916500/quartzite_naica_blok10730_486629825b.jpg",
+        "widthCm": 187,
+        "heightCm": 111,
         "source": "slab",
         "finish": "polished"
       },
@@ -6874,8 +6874,8 @@
       "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.28,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1760083988/zula_vanga_red_deska_3d38b5d961.jpg",
       "sceneTexture": {
         "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.28,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1760083988/zula_vanga_red_deska_3d38b5d961.jpg",
-        "widthCm": 145,
-        "heightCm": 89,
+        "widthCm": 174,
+        "heightCm": 67,
         "source": "slab",
         "finish": "polished"
       },
@@ -7162,11 +7162,11 @@
       "textureScale": "slab",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1760084400/zula_viscont_white_detail_1b3dc43c04.jpg",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1760084400/zula_viscont_white_detail_1b3dc43c04.jpg",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1763734788/zula_viscont_white_blok10070_71595cfcca.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1785484236/zula_viscont_white_blok6758_4effcf5351.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1763734788/zula_viscont_white_blok10070_71595cfcca.jpg",
-        "widthCm": 166,
-        "heightCm": 102,
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1785484236/zula_viscont_white_blok6758_4effcf5351.jpg",
+        "widthCm": 162,
+        "heightCm": 110,
         "source": "slab",
         "finish": "polished"
       },
@@ -7310,11 +7310,11 @@
       "textureScale": "slab",
       "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1760084595/zula_vizag_blue_detail_97f22f77d3.jpg",
       "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1760084595/zula_vizag_blue_detail_97f22f77d3.jpg",
-      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761918456/zula_vizag_blue_blok15368_c1998edc6c.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761918455/zula_vizag_blue_blok16151_82feab7679.jpg",
       "sceneTexture": {
-        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761918456/zula_vizag_blue_blok15368_c1998edc6c.jpg",
-        "widthCm": 171,
-        "heightCm": 104,
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_crop,w_0.46,h_0.36,g_center,y_0.08/c_limit,w_900,f_auto,q_90/v1761918455/zula_vizag_blue_blok16151_82feab7679.jpg",
+        "widthCm": 179,
+        "heightCm": 108,
         "source": "slab",
         "finish": "polished"
       },
