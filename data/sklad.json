@@ -2,18 +2,18 @@
   "meta": {
     "sourceUrl": "https://www.stoneconnection.cz/online-sklad/",
     "catalogUrl": "https://www.stoneconnection.cz/katalog/",
-    "syncedAt": "2026-12-16T01:22:18.633Z",
-    "sourceUpdatedAt": "2026-12-15T05:01:48.142Z",
-    "totalMaterials": 77,
-    "totalBlocks": 148,
-    "totalSlabs": 822,
-    "totalAreaM2": 4122.2,
+    "syncedAt": "2026-12-16T16:06:33.206Z",
+    "sourceUpdatedAt": "2026-12-16T05:01:55.093Z",
+    "totalMaterials": 76,
+    "totalBlocks": 147,
+    "totalSlabs": 802,
+    "totalAreaM2": 4078.22,
     "blocksWithPhoto": 143,
     "blocksFallbackPhoto": 2,
-    "blocksWithoutPhoto": 3,
+    "blocksWithoutPhoto": 2,
     "materialsWithPhoto": 74,
-    "materialsWithoutPhoto": 3,
-    "materialsWithColors": 77,
+    "materialsWithoutPhoto": 2,
+    "materialsWithColors": 76,
     "materialsWithRealizations": 18,
     "materialsWithStudioViz": 73,
     "totalStudioViz": 186,
@@ -5032,7 +5032,7 @@
       "name": "Cielo de Ivory",
       "categoryKey": "zula",
       "categoryLabel": "Žula",
-      "totalAreaM2": 40.9,
+      "totalAreaM2": 40.92,
       "totalSlabs": 6,
       "blockCount": 1,
       "warehouses": [
@@ -5063,7 +5063,7 @@
       "usageSegment": "interior",
       "usageLabel": "Interiér",
       "textureScale": "slab",
-      "maxLengthCm": 336,
+      "maxLengthCm": 337,
       "maxHeightCm": 203,
       "minHeightCm": 203,
       "origin": "Indie",
@@ -5186,7 +5186,7 @@
         {
           "id": "cielo-de-ivory-45598",
           "blockNumber": "45598",
-          "totalAreaM2": 40.9,
+          "totalAreaM2": 40.92,
           "slabCount": 6,
           "warehouses": [
             "Praha",
@@ -5235,15 +5235,6 @@
               "areaM2": 6.8
             },
             {
-              "id": 207364,
-              "length": 336,
-              "height": 203,
-              "thickness": 3,
-              "surface": "lesk/leather",
-              "warehouse": "Praha",
-              "areaM2": 6.82
-            },
-            {
               "id": 207365,
               "length": 336,
               "height": 203,
@@ -5278,6 +5269,15 @@
               "surface": "lesk/leather",
               "warehouse": "Rožnov",
               "areaM2": 6.82
+            },
+            {
+              "id": 207371,
+              "length": 337,
+              "height": 203,
+              "thickness": 3,
+              "surface": "lesk/leather",
+              "warehouse": "Praha",
+              "areaM2": 6.84
             }
           ]
         }
@@ -23072,286 +23072,6 @@
       ]
     },
     {
-      "slug": "new-mountain-pink",
-      "name": "New Mountain Pink",
-      "categoryKey": "zula",
-      "categoryLabel": "Žula",
-      "totalAreaM2": 44,
-      "totalSlabs": 20,
-      "blockCount": 1,
-      "warehouses": [
-        "Praha"
-      ],
-      "thicknesses": [
-        3
-      ],
-      "surfaces": [
-        "lesk, opracované hrany, 3 cm"
-      ],
-      "surfaceFinish": "polished",
-      "colors": [
-        {
-          "key": "ruzova",
-          "label": "Růžová"
-        },
-        {
-          "key": "cervena",
-          "label": "Červená"
-        },
-        {
-          "key": "seda",
-          "label": "Šedá"
-        }
-      ],
-      "tone": "medium",
-      "pattern": "speckled",
-      "bookmatchEligible": false,
-      "usageSegment": "monument_exterior",
-      "usageLabel": "Pomníky & dlažby",
-      "textureScale": "slab",
-      "maxLengthCm": 220,
-      "maxHeightCm": 100,
-      "minHeightCm": 100,
-      "origin": "",
-      "applications": [
-        "Pomníky"
-      ],
-      "catalogUrl": null,
-      "comment": "Růžovo-šedá žula se stejnoměrným středním zrnem a teplým přírodním odstínem. Ekonomický a odolný materiál pro pomníky, hrobové prvky, schodiště a venkovní obklady.",
-      "cardImage": null,
-      "detailSwatchUrl": null,
-      "sceneTextureUrl": null,
-      "sceneTexture": {
-        "url": null,
-        "widthCm": 60,
-        "heightCm": 42,
-        "source": "none",
-        "finish": "polished"
-      },
-      "cardImageSource": "none",
-      "realizationImages": [],
-      "demoVisualizations": [],
-      "galleryImages": [],
-      "alternatives": [
-        {
-          "slug": "cape-red",
-          "name": "Cape Red",
-          "categoryLabel": "Žula",
-          "cardImage": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_700,c_limit/v1761922089/zula_cape_red_deska_313a02ce0d.jpg",
-          "reason": "Blízký odstín (červená) · žula · pomníky & dlažby"
-        },
-        {
-          "slug": "imperial-red",
-          "name": "Imperial Red",
-          "categoryLabel": "Žula",
-          "cardImage": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_700,c_limit/v1761917913/zula_imperial_red_blok145877_921ba508a1.jpg",
-          "reason": "Blízký odstín (červená) · žula · pomníky & dlažby"
-        }
-      ],
-      "blocks": [
-        {
-          "id": "new-mountain-pink-po250107",
-          "blockNumber": "PO250107",
-          "totalAreaM2": 44,
-          "slabCount": 20,
-          "warehouses": [
-            "Praha"
-          ],
-          "thicknesses": [
-            3
-          ],
-          "surfaces": [
-            "lesk, opracované hrany, 3 cm"
-          ],
-          "hasRealPhoto": false,
-          "featuredImage": null,
-          "detailImages": [],
-          "slabs": [
-            {
-              "id": 2659,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2660,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2661,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2662,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2663,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2664,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2665,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2666,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2667,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2668,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2669,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2670,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2671,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2672,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2673,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2674,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2675,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2676,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2677,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            },
-            {
-              "id": 2678,
-              "length": 220,
-              "height": 100,
-              "thickness": 3,
-              "surface": "lesk, opracované hrany, 3 cm",
-              "warehouse": "Praha",
-              "areaM2": 2.2
-            }
-          ]
-        }
-      ]
-    },
-    {
       "slug": "rio-verde",
       "name": "Rio Verde",
       "categoryKey": "zula",
@@ -26524,7 +26244,7 @@
       "materialSlug": "cielo-de-ivory",
       "categoryKey": "zula",
       "categoryLabel": "Žula",
-      "totalAreaM2": 40.9,
+      "totalAreaM2": 40.92,
       "slabCount": 6,
       "warehouses": [
         "Praha",
@@ -26579,15 +26299,6 @@
           "areaM2": 6.8
         },
         {
-          "id": 207364,
-          "length": 336,
-          "height": 203,
-          "thickness": 3,
-          "surface": "lesk/leather",
-          "warehouse": "Praha",
-          "areaM2": 6.82
-        },
-        {
           "id": 207365,
           "length": 336,
           "height": 203,
@@ -26622,6 +26333,15 @@
           "surface": "lesk/leather",
           "warehouse": "Rožnov",
           "areaM2": 6.82
+        },
+        {
+          "id": 207371,
+          "length": 337,
+          "height": 203,
+          "thickness": 3,
+          "surface": "lesk/leather",
+          "warehouse": "Praha",
+          "areaM2": 6.84
         }
       ]
     },
@@ -37395,217 +37115,6 @@
           "surface": "lesk",
           "warehouse": "Praha",
           "areaM2": 5.89
-        }
-      ]
-    },
-    {
-      "id": "new-mountain-pink-po250107",
-      "blockNumber": "PO250107",
-      "materialName": "New Mountain Pink",
-      "materialSlug": "new-mountain-pink",
-      "categoryKey": "zula",
-      "categoryLabel": "Žula",
-      "totalAreaM2": 44,
-      "slabCount": 20,
-      "warehouses": [
-        "Praha"
-      ],
-      "thicknesses": [
-        3
-      ],
-      "surfaces": [
-        "lesk, opracované hrany, 3 cm"
-      ],
-      "colors": [
-        "ruzova",
-        "cervena",
-        "seda"
-      ],
-      "cardImage": null,
-      "cardImageSource": "none",
-      "hasRealPhoto": false,
-      "featuredImage": null,
-      "detailImages": [],
-      "slabs": [
-        {
-          "id": 2659,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2660,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2661,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2662,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2663,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2664,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2665,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2666,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2667,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2668,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2669,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2670,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2671,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2672,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2673,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2674,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2675,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2676,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2677,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
-        },
-        {
-          "id": 2678,
-          "length": 220,
-          "height": 100,
-          "thickness": 3,
-          "surface": "lesk, opracované hrany, 3 cm",
-          "warehouse": "Praha",
-          "areaM2": 2.2
         }
       ]
     },
