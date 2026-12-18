@@ -1,8 +1,8 @@
 {
   "meta": {
     "sourceUrl": "https://www.stoneconnection.cz/katalog/",
-    "syncedAt": "2026-12-17T11:46:56.614Z",
-    "totalProducts": 119,
+    "syncedAt": "2026-12-18T11:27:49.429Z",
+    "totalProducts": 120,
     "inStockCount": 47
   },
   "products": [
@@ -5705,6 +5705,53 @@
       "inStockBlocks": 2,
       "inStockSlabs": 2,
       "comment": "Světlá žula kombinující bílou a stříbrošedou krystalickou strukturu s klidným celkovým vyzněním. Odolná volba pro větší interiérové plochy, pracovní desky i parapety."
+    },
+    {
+      "id": "516",
+      "slug": "serra-grey",
+      "name": "Serra Grey",
+      "categoryKey": "zula",
+      "categoryLabel": "Žula",
+      "origin": "Portugalsko",
+      "colors": [
+        {
+          "key": "seda",
+          "label": "Šedá"
+        }
+      ],
+      "applications": [
+        "Bazény a Wellness",
+        "Exteriéry",
+        "Fasády a obklady",
+        "Hřbitovní architektura",
+        "Interiéry",
+        "Koupelny",
+        "Kuchyně"
+      ],
+      "collections": [
+        "prirodni-kamen"
+      ],
+      "usageSegment": "interior",
+      "usageLabel": "Interiér",
+      "surfaceFinish": "polished",
+      "textureScale": "fine",
+      "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1797579554/zula_serra_grey_detail2_a0e3863dd6.jpg",
+      "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1797579554/zula_serra_grey_detail2_a0e3863dd6.jpg",
+      "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1797579554/zula_serra_grey_detail2_a0e3863dd6.jpg",
+      "sceneTexture": {
+        "url": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1797579554/zula_serra_grey_detail2_a0e3863dd6.jpg",
+        "widthCm": 65,
+        "heightCm": 46,
+        "source": "detail",
+        "finish": "polished"
+      },
+      "realizationImages": [],
+      "demoVisualizations": [],
+      "bookmatchEligible": false,
+      "inStockSlug": null,
+      "inStockBlocks": 0,
+      "inStockSlabs": 0,
+      "comment": "Žula z oblasti Portugalsko v odstínech šedá s přirozenou kresbou vhodnou pro kuchyňské desky, koupelny i architektonické obklady."
     },
     {
       "id": "435",

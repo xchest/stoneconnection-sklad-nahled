@@ -2,8 +2,8 @@
   "meta": {
     "sourceUrl": "https://www.stoneconnection.cz/online-sklad/",
     "catalogUrl": "https://www.stoneconnection.cz/katalog/",
-    "syncedAt": "2026-12-17T11:46:56.614Z",
-    "sourceUpdatedAt": "2026-12-17T05:01:52.573Z",
+    "syncedAt": "2026-12-18T11:27:49.429Z",
+    "sourceUpdatedAt": "2026-12-18T05:01:41.954Z",
     "totalMaterials": 76,
     "totalBlocks": 147,
     "totalSlabs": 802,
@@ -21744,17 +21744,6 @@
           "rawUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_75,w_800/v1761918456/zula_vizag_blue_blok15368_c1998edc6c.jpg"
         },
         {
-          "label": "Blok 45433 — celá deska",
-          "kind": "slab",
-          "blockNumber": "45433",
-          "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
-          "slabCardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_700,c_limit/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
-          "thumbUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_240,h_180,c_fill,g_center/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
-          "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
-          "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
-          "rawUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_75,w_800/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg"
-        },
-        {
           "label": "Blok PIL-288 — celá deska",
           "kind": "slab",
           "blockNumber": "PIL-288",
@@ -21786,6 +21775,17 @@
           "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1797237040/zula_vizag_blue_blok_PIL_1092_deska_488e198fc3.jpg",
           "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1797237040/zula_vizag_blue_blok_PIL_1092_deska_488e198fc3.jpg",
           "rawUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_75,w_800/v1797237040/zula_vizag_blue_blok_PIL_1092_deska_488e198fc3.jpg"
+        },
+        {
+          "label": "Blok 45433 — celá deska",
+          "kind": "slab",
+          "blockNumber": "45433",
+          "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
+          "slabCardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_700,c_limit/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
+          "thumbUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_240,h_180,c_fill,g_center/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
+          "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
+          "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
+          "rawUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_75,w_800/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg"
         },
         {
           "label": "Vizag Blue — katalogová kresba",
@@ -21910,64 +21910,6 @@
               "surface": "lesk",
               "warehouse": "Praha",
               "areaM2": 5.34
-            }
-          ]
-        },
-        {
-          "id": "vizag-blue-45433",
-          "blockNumber": "45433",
-          "totalAreaM2": 16.68,
-          "slabCount": 3,
-          "warehouses": [
-            "Praha",
-            "Rožnov"
-          ],
-          "thicknesses": [
-            3
-          ],
-          "surfaces": [
-            "lesk"
-          ],
-          "hasRealPhoto": true,
-          "featuredImage": {
-            "label": "Blok 45433 — celá deska",
-            "kind": "slab",
-            "blockNumber": "45433",
-            "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
-            "slabCardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_700,c_limit/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
-            "thumbUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_240,h_180,c_fill,g_center/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
-            "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
-            "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
-            "rawUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_75,w_800/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg"
-          },
-          "detailImages": [],
-          "slabs": [
-            {
-              "id": 178261,
-              "length": 281,
-              "height": 197,
-              "thickness": 3,
-              "surface": "lesk",
-              "warehouse": "Praha",
-              "areaM2": 5.54
-            },
-            {
-              "id": 268704,
-              "length": 281,
-              "height": 197,
-              "thickness": 3,
-              "surface": "lesk",
-              "warehouse": "Praha",
-              "areaM2": 5.54
-            },
-            {
-              "id": 269261,
-              "length": 283,
-              "height": 198,
-              "thickness": 3,
-              "surface": "lesk",
-              "warehouse": "Rožnov",
-              "areaM2": 5.6
             }
           ]
         },
@@ -22326,6 +22268,64 @@
               "surface": "lesk",
               "warehouse": "Praha",
               "areaM2": 5.22
+            }
+          ]
+        },
+        {
+          "id": "vizag-blue-45433",
+          "blockNumber": "45433",
+          "totalAreaM2": 16.68,
+          "slabCount": 3,
+          "warehouses": [
+            "Praha",
+            "Rožnov"
+          ],
+          "thicknesses": [
+            3
+          ],
+          "surfaces": [
+            "lesk"
+          ],
+          "hasRealPhoto": true,
+          "featuredImage": {
+            "label": "Blok 45433 — celá deska",
+            "kind": "slab",
+            "blockNumber": "45433",
+            "cardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_640,h_440,c_fill,g_center/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
+            "slabCardUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_700,c_limit/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
+            "thumbUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_240,h_180,c_fill,g_center/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
+            "fullUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_auto,w_1400,c_limit/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
+            "sceneUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/c_limit,w_900,f_auto,q_90/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg",
+            "rawUrl": "https://res.cloudinary.com/diizxq7gf/image/upload/f_auto,q_75,w_800/v1785484755/zula_vizag_blue_blok45433_ae61d6e9b2.jpg"
+          },
+          "detailImages": [],
+          "slabs": [
+            {
+              "id": 178261,
+              "length": 281,
+              "height": 197,
+              "thickness": 3,
+              "surface": "lesk",
+              "warehouse": "Praha",
+              "areaM2": 5.54
+            },
+            {
+              "id": 268704,
+              "length": 281,
+              "height": 197,
+              "thickness": 3,
+              "surface": "lesk",
+              "warehouse": "Praha",
+              "areaM2": 5.54
+            },
+            {
+              "id": 269261,
+              "length": 283,
+              "height": 198,
+              "thickness": 3,
+              "surface": "lesk",
+              "warehouse": "Rožnov",
+              "areaM2": 5.6
             }
           ]
         }
