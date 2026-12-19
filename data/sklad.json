@@ -2,12 +2,12 @@
   "meta": {
     "sourceUrl": "https://www.stoneconnection.cz/online-sklad/",
     "catalogUrl": "https://www.stoneconnection.cz/katalog/",
-    "syncedAt": "2026-12-18T11:27:49.429Z",
-    "sourceUpdatedAt": "2026-12-18T05:01:41.954Z",
+    "syncedAt": "2026-12-19T10:52:34.502Z",
+    "sourceUpdatedAt": "2026-12-19T05:01:39.026Z",
     "totalMaterials": 76,
     "totalBlocks": 147,
-    "totalSlabs": 802,
-    "totalAreaM2": 4078.22,
+    "totalSlabs": 800,
+    "totalAreaM2": 4065.88,
     "blocksWithPhoto": 143,
     "blocksFallbackPhoto": 2,
     "blocksWithoutPhoto": 2,
@@ -11803,8 +11803,8 @@
       "name": "Nero Assoluto Zimbabwe",
       "categoryKey": "zula",
       "categoryLabel": "Žula",
-      "totalAreaM2": 232.39,
-      "totalSlabs": 39,
+      "totalAreaM2": 226.33,
+      "totalSlabs": 38,
       "blockCount": 7,
       "warehouses": [
         "Praha",
@@ -12208,8 +12208,8 @@
         {
           "id": "nero-assoluto-zimbabwe-po260123",
           "blockNumber": "PO260123",
-          "totalAreaM2": 42.38,
-          "slabCount": 7,
+          "totalAreaM2": 36.32,
+          "slabCount": 6,
           "warehouses": [
             "Praha",
             "Rožnov"
@@ -12259,15 +12259,6 @@
             },
             {
               "id": 231564,
-              "length": 290,
-              "height": 209,
-              "thickness": 2,
-              "surface": "antic",
-              "warehouse": "Praha",
-              "areaM2": 6.06
-            },
-            {
-              "id": 263412,
               "length": 290,
               "height": 209,
               "thickness": 2,
@@ -14329,8 +14320,8 @@
       "name": "Paradiso Classico",
       "categoryKey": "zula",
       "categoryLabel": "Žula",
-      "totalAreaM2": 134.74,
-      "totalSlabs": 24,
+      "totalAreaM2": 128.46,
+      "totalSlabs": 23,
       "blockCount": 4,
       "warehouses": [
         "Praha"
@@ -14640,8 +14631,8 @@
         {
           "id": "paradiso-classico-45355",
           "blockNumber": "45355",
-          "totalAreaM2": 96.2,
-          "slabCount": 17,
+          "totalAreaM2": 89.92,
+          "slabCount": 16,
           "warehouses": [
             "Praha"
           ],
@@ -14784,15 +14775,6 @@
               "surface": "lesk",
               "warehouse": "Praha",
               "areaM2": 5.66
-            },
-            {
-              "id": 269350,
-              "length": 311,
-              "height": 202,
-              "thickness": 7,
-              "surface": "lesk",
-              "warehouse": "Praha",
-              "areaM2": 6.28
             },
             {
               "id": 269361,
@@ -31008,8 +30990,8 @@
       "materialSlug": "nero-assoluto-zimbabwe",
       "categoryKey": "zula",
       "categoryLabel": "Žula",
-      "totalAreaM2": 42.38,
-      "slabCount": 7,
+      "totalAreaM2": 36.32,
+      "slabCount": 6,
       "warehouses": [
         "Praha",
         "Rožnov"
@@ -31064,15 +31046,6 @@
         },
         {
           "id": 231564,
-          "length": 290,
-          "height": 209,
-          "thickness": 2,
-          "surface": "antic",
-          "warehouse": "Praha",
-          "areaM2": 6.06
-        },
-        {
-          "id": 263412,
           "length": 290,
           "height": 209,
           "thickness": 2,
@@ -32112,8 +32085,8 @@
       "materialSlug": "paradiso-classico",
       "categoryKey": "zula",
       "categoryLabel": "Žula",
-      "totalAreaM2": 96.2,
-      "slabCount": 17,
+      "totalAreaM2": 89.92,
+      "slabCount": 16,
       "warehouses": [
         "Praha"
       ],
@@ -32263,15 +32236,6 @@
           "surface": "lesk",
           "warehouse": "Praha",
           "areaM2": 5.66
-        },
-        {
-          "id": 269350,
-          "length": 311,
-          "height": 202,
-          "thickness": 7,
-          "surface": "lesk",
-          "warehouse": "Praha",
-          "areaM2": 6.28
         },
         {
           "id": 269361,
